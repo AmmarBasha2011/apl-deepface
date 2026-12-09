@@ -1,20 +1,20 @@
 {
-  "name": "deepface",
-  "package": "deepface",
-  "version": "1.0.0",
-  "title": "مكتبة deepface — مكتبة deepface للغة APL للغة APL",
-  "description": "مكتبة deepface للغة APL. كلمات عربية للغة APL تلف حزمة deepface.",
-  "entry": "deepface_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "deepface"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "deepface"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-deepface"
+ "name": "deepface",
+ "package": "deepface",
+ "version": "1.0.0",
+ "title": "مكتبة deepface للغة APL",
+ "description": "مكتبة deepface للغة APL. كلمات عربية للغة APL تلف حزمة deepface.",
+ "entry": "deepface_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "deepface"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "deepface"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-deepface"
 }
